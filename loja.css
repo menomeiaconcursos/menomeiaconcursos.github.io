@@ -294,3 +294,19 @@ mark.mt { color: inherit; background: linear-gradient(100deg, transparent 0 2%, 
 .galeria-retrato { grid-auto-columns: 62%; }
 @media (min-width: 700px) { .galeria-retrato { grid-auto-columns: 30%; } }
 @media (min-width: 1000px) { .galeria-retrato { grid-auto-columns: 22%; } }
+
+/* números do material (só contagens reais, lidas do PDF) */
+.numeros { list-style: none; padding: 0; margin: 0 0 1.2em; display: flex; flex-wrap: wrap; gap: 10px; }
+.num { background: rgba(255, 255, 255, .07); border: 1px solid rgba(255, 255, 255, .16); border-radius: 12px; padding: .55em .9em; min-width: 92px; }
+.num strong { display: block; font: 400 1.9rem/1 "Anton", Impact, sans-serif; color: var(--amarelo); }
+.num span { font: 700 .78rem/1.2 "Jakarta"; letter-spacing: .04em; color: var(--creme); opacity: .88; }
+
+/* exemplos reais de mnemônico e pegadinha */
+.grade-exc { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; margin-top: 1.4em; }
+.exc { border-radius: var(--raio); padding: 20px 22px 18px; border: 2px solid var(--tinta); box-shadow: var(--sombra); }
+.exc h3 { font: 400 1.35rem/1.15 "Anton", Impact, sans-serif; text-transform: none; letter-spacing: .01em; margin-bottom: .4em; }
+.exc p { margin: 0; font-size: 1rem; }
+.exc-r { font: 800 .74rem/1 "Jakarta" !important; letter-spacing: .16em; margin-bottom: .8em !important; }
+.exc-mnemo { background: var(--amarelo); color: var(--tinta); }
+.exc-pegadinha { background: var(--tinta); color: var(--creme); box-shadow: 6px 6px 0 var(--amarelo); }
+.exc-pegadinha .exc-r { color: var(--amarelo); }
