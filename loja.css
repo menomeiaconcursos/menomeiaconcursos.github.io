@@ -289,3 +289,8 @@ mark.mt { color: inherit; background: linear-gradient(100deg, transparent 0 2%, 
   .barra.on ~ .dm-flutuante, body.barra-on .dm-flutuante { bottom: 24px; right: 460px; }
   .rodape { padding-bottom: 140px; }
 }
+
+/* páginas em pé (flashcards) */
+.galeria-retrato { grid-auto-columns: 62%; }
+@media (min-width: 700px) { .galeria-retrato { grid-auto-columns: 30%; } }
+@media (min-width: 1000px) { .galeria-retrato { grid-auto-columns: 22%; } }
